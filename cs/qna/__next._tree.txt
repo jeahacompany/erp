@@ -1,2 +1,2 @@
-:HL["/erp/_next/static/chunks/1x6axmfwifgzh.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"(erp)","param":null,"prefetchHints":4192,"slots":{"children":{"name":"cs","param":null,"prefetchHints":4192,"slots":{"children":{"name":"qna","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}}}},"staleTime":300,"buildId":"Ti3jHGxuRi9R1TVqoaMZA"}
+:HL["/erp/_next/static/chunks/1wb5uvkojivsx.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"(erp)","param":null,"prefetchHints":4192,"slots":{"children":{"name":"cs","param":null,"prefetchHints":4192,"slots":{"children":{"name":"qna","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}}}},"staleTime":300,"buildId":"JAkoHbLBF91cgbJylK33y"}
