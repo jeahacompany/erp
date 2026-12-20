@@ -1,2 +1,2 @@
-:HL["/erp/_next/static/chunks/0gj1sgcnxhwud.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"(erp)","param":null,"prefetchHints":4192,"slots":{"children":{"name":"money","param":null,"prefetchHints":4192,"slots":{"children":{"name":"biz-cards","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}}}},"staleTime":300,"buildId":"qoHo_kMv392-hwxpEhNc8"}
+:HL["/erp/_next/static/chunks/3nyga9g_vtqyb.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"(erp)","param":null,"prefetchHints":4192,"slots":{"children":{"name":"money","param":null,"prefetchHints":4192,"slots":{"children":{"name":"biz-cards","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}}}},"staleTime":300,"buildId":"g-TE4xA-ZDj93_DtFMQ02"}
