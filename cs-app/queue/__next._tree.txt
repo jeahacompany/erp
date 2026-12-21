@@ -1,2 +1,2 @@
 :HL["/erp/_next/static/chunks/0m2r04ig6lvlw.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"cs-app","param":null,"prefetchHints":4192,"slots":{"children":{"name":"queue","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"r5epS1XgusD8_XKoQChkO"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"cs-app","param":null,"prefetchHints":4192,"slots":{"children":{"name":"queue","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"j-PVFrcVFohYtW0CB9a33"}
