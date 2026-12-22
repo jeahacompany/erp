@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,40646,e=>{"use strict";var t=e.i(43476),c=e.i(71645),s=e.i(17697);e.s(["default",0,function(){return(0,t.jsx)(c.Suspense,{fallback:(0,t.jsx)("p",{className:"p-6 text-center text-[14px] text-[#76746e]",children:"불러오는 중…"}),children:(0,t.jsx)(s.ProfitScreen,{})})}])}]);
